@@ -48,9 +48,17 @@ Una migración ligera y eficiente del proyecto original Miner Control de Electro
 
 La aplicación utiliza el plugin `shell` de Tauri v2 con permisos granulares para ejecutar únicamente los procesos autorizados (`xmrig` y `powershell` para comandos de sistema).
 
+## ⚠️ Advertencia de Antivirus (Falso Positivo)
+
+**IMPORTANTE:** Debido a que el instalador incluye el binario de **XMRig (`xmrig.exe`)**, es muy probable que Windows Defender o cualquier otro antivirus lo detecte como una amenaza (troyano, minero no deseado, etc.).
+
+- **¿Por qué ocurre esto?** Los motores de antivirus marcan automáticamente cualquier ejecutable de minería para proteger a los usuarios de software malicioso que mina sin su consentimiento.
+- **Seguridad:** El binario incluido es la versión oficial de XMRig. Si descargas este proyecto desde su repositorio oficial, el aviso es un **falso positivo**.
+- **Solución:** Para un funcionamiento correcto, deberás agregar la carpeta de instalación o el archivo `xmrig.exe` a la **lista de exclusiones** de tu antivirus.
+
 ---
 
-Advertencia: Esta herramienta es una interfaz de gestión y no está afiliada oficialmente con el equipo de desarrollo de XMRig ni con el proyecto Monero.
+**Advertencia:** Esta herramienta es una interfaz de gestión y no está afiliada oficialmente con el equipo de desarrollo de XMRig ni con el proyecto Monero.
 ---
 
 
